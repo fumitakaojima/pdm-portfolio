@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="尾島史隆。PdMへの転向を目指す実務経験と判断の記録。AI UX設計・社内BI共同開発・新市場検証。"><title>尾島 史隆｜仕事の記録</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header id="top" class="site-header">
+<a class="brand" href="#top">尾島 史隆<span>仕事の記録</span></a>
+<nav aria-label="メイン">
+<a href="#work">取り組んだ仕事</a><a href="#about">このサイトについて</a>
+</nav>
+
+</header>
+<main id="main">
+<section class="intro wrap" aria-labelledby="profile-name">
+<div class="intro-heading">
+<p class="intro-kicker">仕事の記録</p><h1 id="profile-name">尾島 史隆</h1><h2>課題を見つけ、<br>判断し、形にする。</h2>
+</div>
+<div class="intro-context">
+<p class="intro-summary">AIを活用した業務設計<span>／</span><br>データによる意思決定<span>／</span><br>新市場の仮説検証</p><p class="career-note">これまでの実務を、3つの事例にまとめました。<br>現在は、プロダクトマネージャーへの転向を目指しています。</p>
+</div>
+</section>
+<section id="work" class="wrap work" aria-labelledby="work-title">
+<div class="section-heading">
+<h2 id="work-title">3つの実務経験</h2><span>一覧から、それぞれの判断へ</span>
+</div>
+<ol class="project-list">
+<li>
+<a class="project-link" href="#case01"><span class="project-number">01</span>
+<div class="project-copy">
+<h3>人とAIの役割分担を設計</h3><p class="project-description">Cursor上のClaude Codeを使った制作ワークフロー</p>
+</div>
+<span class="project-read">事例を読む <span aria-hidden="true">↓</span></span></a>
+</li>
+<li>
+<a class="project-link" href="#case02"><span class="project-number">02</span>
+<div class="project-copy">
+<h3>数字を意思決定につなぐ</h3><p class="project-description">社内BIの要件定義・画面試作と、エンジニアとの開発協働</p>
+</div>
+<span class="project-read">事例を読む <span aria-hidden="true">↓</span></span></a>
+</li>
+<li>
+<a class="project-link" href="#case03"><span class="project-number">03</span>
+<div class="project-copy">
+<h3>事業の前提を検証し直す</h3><p class="project-description">市場調査・KPI分析をもとに、方針転換を上長に提案</p>
+</div>
+<span class="project-read">事例を読む <span aria-hidden="true">↓</span></span></a>
+</li>
+</ol>
+</section>
+<article id="case01">
+<section class="case-hero">
+<div class="wrap">
+<div class="eyebrow">
+事例 01　AI記事制作のワークフロー
+</div>
+<h2>自律実行とコーチング、<br>2つの進め方を設計した。</h2><p>新規制作では制作から公開までの速さを、難しいリライトでは方針を考える時間を重視しました。</p>
+<div class="meta">
+<span>担当 <b>課題整理 / UX・業務フロー設計 / 実装指示 / 導入・改善</b></span><span>対象 <b>制作業務 / 2026年</b></span>
+</div>
+</div>
+</section>
+<div class="wrap case-visual">
+<figure class="workflow-preview">
+<figcaption>
+Cursor / Claude Code <span>再構成した操作イメージ</span>
+</figcaption>
+<div class="workflow-layout">
+<div class="terminal">
+<div class="terminal-bar">
+記事制作のワークフロー
+</div>
+<p class="prompt">› 記事制作のスキルを呼び出す</p><p class="terminal-muted">目的・読者・制作条件を入力</p>
+<div class="demo-controls" role="group" aria-label="説明の表示切替">
+<button data-preview="auto" aria-pressed="true">自律実行を見る</button><button data-preview="coach" aria-pressed="false">対話の例を見る</button>
+</div>
+<div aria-live="polite">
+<p id="terminal-question"></p><p id="terminal-answer"></p><p id="terminal-result"></p>
+</div>
+</div>
+<div class="workflow-notes">
+<span class="micro">人とAIの役割分担</span><h3 id="preview-title"></h3><p id="preview-copy"></p><a href="#boundary">判断とフィードバックの流れへ ↗</a>
+</div>
+</div>
+<p class="visual-note">Cursor上のClaude Codeでの操作を、説明用に再構成したイメージです。</p>
+</figure>
+</div>
+<section class="wrap summary">
+<div>
+<span class="eyebrow">この仕事について</span><h3>概要</h3>
+</div>
+<div class="summary-items">
+<p><span>課題</span>新規制作では初稿を出すスピードが求められる一方、難しいリライトでは、改善すべき課題や方針を深く考える必要があった。</p><p><span>設計判断</span>制作目的に応じて、自律実行とコーチングの2つの進め方を設計。AIに工程を任せる場合と、対話を通じて人が判断する場合を使い分けた。</p><p><span>実行・結果</span>Cursor上のClaude Codeで両方を実務に導入。実際の制作で得たフィードバックをもとに、ワークフローを改善した。</p>
+</div>
+</section>
+<div class="wrap story">
+<aside>
+<span>目次</span><a href="#decision">01 目的から選ぶ</a><a href="#boundary">02 作業境界を変える</a><a href="#process">03 判断を実装へ</a><a href="#evidence">04 運用中の見直し</a><a href="#learning">05 実務で変えたこと</a>
+</aside>
+<div class="story-main">
+<section id="decision">
+<div class="eyebrow">
+使い分け
+</div>
+<h3>制作から公開までの速さと、方針を考える時間。</h3><p>新規記事では、公開して反応を確かめる速さを重視する。一方、改善が難しいリライトでは、何が課題か、調査が施策や本文につながっているかを深く考える必要があると捉えた。</p><p>新規／リライトだけで固定せず、難度や改善の経緯に応じて介入を増やす。初回のリライトはAI主体で進め、改善が続かない場合には前提を人と見直すという判断も含む。</p>
+<div class="choice-top">
+今回、優先する価値は？
+</div>
+<div class="choices">
+<div>
+<span class="tag">自律実行</span><h4>制作から公開まで任せる</h4><p>新規制作・初期検証</p><strong>↓ 自律実行</strong><small>AI主体で公開まで進め、必要に応じて人が指示・停止・確認する。</small>
+</div>
+<div>
+<span class="tag human">コーチング</span><h4>課題の見立てを深める</h4><p>難しいリライト・改善の停滞</p><strong>↓ コーチング</strong><small>進捗確認と方針のすり合わせを段階的に挟み、認識のずれと手戻りを抑える。</small>
+</div>
+</div>
+<details>
+<summary>検討した選択肢とトレードオフ</summary>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>選択肢</th><th>得られるもの</th><th>引き受ける制約</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全工程をAI主体で進める</td><td>途中の待ち時間を減らす</td><td>前提のずれを見逃す可能性</td>
+</tr>
+<tr>
+<td>常に人が確認する</td><td>判断を細かく調整できる</td><td>確認と切り替えの負担</td>
+</tr>
+<tr class="chosen">
+<td>目的で2つのUXを使い分ける</td><td>速さと深さを選択できる</td><td>選び方・確認点の設計が必要</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+</section>
+<section id="boundary">
+<div class="eyebrow">
+進行の設計
+</div>
+<h3>いつ、人の判断を求めるか。</h3><p>どちらも人が介入できるハイブリッド設計。違いは介入できるかどうかではなく、いつ人の判断を求めるか。自律実行はAI主体で制作から公開まで進め、コーチングは制作中の進捗確認と方針のすり合わせを段階的に組み込んだ。</p>
+<div class="decision-map">
+<div class="map-heading">
+<span>進め方を決める</span><span class="map-legend">緑：AIの工程　茶：人の判断</span>
+</div>
+<div class="map-origin">
+<small>目的 / 課題</small><strong>制作・公開を速く進めるか。課題の見立てを深めるか。</strong><p>目的・難易度・これまでの改善回数をもとに選ぶ</p>
+</div>
+<div class="map-branches">
+<section>
+<div class="branch-title">
+<span>自律実行</span><h4>制作から公開まで自律実行</h4>
+</div>
+<p class="flow-note">実行中はいつでもチャットで指示・停止・確認可能</p>
+<ol>
+<li class="human">
+<small>人</small><strong>目的と条件を決める</strong>
+</li>
+<li>
+<small>AI</small><strong>調査 → 構成 → 制作</strong><p>Claude CodeがAI主体で連続して進める</p>
+</li>
+<li>
+<small>AI</small><strong>チェック → 社内CMSへ公開</strong><p>Claude Codeが自社開発CMSへの公開まで自動実行</p>
+</li>
+
+</ol>
+</section>
+<section>
+<div class="branch-title">
+<span>コーチング</span><h4>段階的に確認・すり合わせる</h4>
+</div>
+<ol>
+<li>
+<small>AI</small><strong>課題・選択肢を整理する</strong>
+</li>
+<li class="human">
+<small>人</small><strong>進捗と方針をすり合わせる</strong><p>何を変えるか。その根拠は何か。</p>
+</li>
+<li>
+<small>AI</small><strong>構成・本文に反映する</strong>
+</li>
+<li class="human">
+<small>人</small><strong>段階ごとに根拠と品質を確かめる</strong><p>制作中の認識のずれと手戻りを抑える</p>
+</li>
+</ol>
+</section>
+</div>
+<div class="map-return">
+<span aria-hidden="true">↶</span>
+<div>
+<strong>検証・フィードバック</strong><p>反応や品質のずれを、読者の前提・確認点・進め方へ戻す。</p>
+</div>
+<a href="#decision">目的 / 課題を見直す ↑</a>
+</div>
+</div>
+<div class="gate">
+<span>人が確認すること</span><h4>「調べたこと」が「打ち手」になっているか。</h4><p>競合との差や読者の疑問を拾うだけで終わらず、なぜその構成・施策なのかを確認する。このつながりを問い直すことを、人の介入価値と捉えた。</p>
+</div>
+</section>
+<section id="process">
+<div class="eyebrow">
+実装と導入
+</div>
+<h3>要件整理から、実務での利用まで。</h3>
+<ol class="timeline">
+<li>
+<span>01 課題</span><h4>生成の前後に残る手作業と判断</h4><p>制作担当者が、調査・方針・確認の間をつなぐ負担を捉えた。</p>
+</li>
+<li>
+<span>02 選択肢</span><h4>自動化の範囲と、確認の密度を比較</h4><p>途中確認を減らす体験と、思考を支える体験を整理した。</p>
+</li>
+<li>
+<span>03 判断</span><h4>目的によって2つの進行体験を用意</h4><p>速さを求める場面と、深い課題特定が必要な場面を分けた。</p>
+</li>
+<li>
+<span>04 実装</span><h4>工程・入出力・確認点を定義</h4><p>要件とUXを整理し、Claude Code等へ実装を指示。コード生成・修正にはAIを活用し、動作を確認した。</p>
+</li>
+<li>
+<span>05 導入</span><h4>両モードを実務で利用</h4><p>Cursor上のClaude Codeで両方を使い、制作の目的に合わせて進め方を選んだ。</p>
+</li>
+<li>
+<span>06 改善</span><h4>読者の前提と確認の観点を工程へ戻す</h4><p>読者の前提と確認の観点を定義し、フィードバックを次の工程設計へ戻す。</p>
+</li>
+</ol>
+</section>
+<section id="evidence">
+<div class="eyebrow">
+運用中の見直し
+</div>
+<h3>実務で見つかった問題と、変えたこと。</h3><p>制作フローの運用を通じて、読者理解と確認の進め方を見直した。</p>
+<div class="evidence-card">
+<span class="tag">改善例 1　読者の前提</span><h4>文章の修正より先に、<br>読者の前提を見直した。</h4>
+<div class="before-after">
+<div>
+<small>見つかった問題</small><p>読者がすでにテーマを理解し、行動を決めている前提で制作。</p>
+</div>
+<b>→</b>
+<div>
+<small>変更したこと</small><p>検索段階・前提知識・検索に至る思考フローを必須化。初期設計と最終確認に組み込んだ。</p>
+</div>
+</div>
+<p>個別の表現の問題を、ユーザー理解の入力と検証の問題へさかのぼって捉え直した。</p>
+</div>
+<div class="evidence-card">
+<span class="tag">改善例 2　制作と確認の流れ</span><h4>品質の強みと、<br>人の負担を同時に見直した。</h4><p>Claude CodeとClaude chatの比較では、構成・正確性・文章の具体性・運用負担にトレードオフがあった。</p>
+<div class="decision-strip">
+<span>2媒体の併用<br><small>運用が複雑になる</small></span><b>→</b><strong>Codeへ一本化<br><small>執筆ルールを集約し、人のレビューを再設計</small></strong>
+</div>
+<p>新規制作では途中の構成確認を減らし、リライトでは方針の対話を残した。ツール選択だけでなく、執筆条件と確認のタイミングを変えた。</p>
+</div>
+<div class="loop" aria-label="フィードバック学習ループ">
+<div>
+<b>01</b>ずれを発見
+</div>
+<span>→</span>
+<div>
+<b>02</b>原因を見立てる
+</div>
+<span>→</span>
+<div>
+<b>03</b>工程に反映
+</div>
+<span>→</span>
+<div>
+<b>04</b>次の制作で確認
+</div>
+</div>
+<p class="loop-caption">↻ 個別の修正を、次の制作で確かめられるルールに戻す</p>
+</section>
+<section id="learning">
+<div class="eyebrow">実務で変えたこと</div>
+<h3>読者の前提と、確認のタイミングを見直した。</h3>
+<p>両モードを実務で使い、読者の検索段階・前提知識・検索に至る思考フローを初期設計と最終確認に組み込んだ。新規制作では途中の構成確認を減らし、難しいリライトでは方針をすり合わせる対話を残した。</p>
+</section>
+</div>
+</div>
+</article>
+<section class="wrap related">
+<div class="section-label">
+調査とデータから、判断する <span>事例 02・03</span>
+</div>
+<div class="related-grid">
+<article id="case02">
+<span class="num">事例 02　社内BIツール</span><h3>集計フローと画面を試作し、<br>エンジニアと仕様を詰めた。</h3>
+<figure class="bi-visual">
+<figcaption>
+判断のための情報設計 <span>匿名・ダミーデータによる模式画面</span>
+</figcaption>
+<div class="bi-layout">
+<div class="bi-nav">
+<b>実績の確認</b><span class="active">全体KPI</span><span>日別</span><span>記事別</span><span>流入指標</span>
+</div>
+<div class="bi-main">
+<div class="bi-heading">
+<b>全体の変化をつかむ</b><span>例示期間：4週間</span>
+</div>
+<div class="bi-kpis">
+<div>
+<small>成果指数</small><strong>108</strong>
+</div>
+<div>
+<small>流入指数</small><strong>94</strong>
+</div>
+<div>
+<small>転換指数</small><strong>115</strong>
+</div>
+</div>
+<svg viewBox="0 0 600 130" role="img" aria-label="仮の推移。成果が伸びる一方で流入は低下する例"><path d="M10 30H590 M10 70H590 M10 110H590" stroke="#d8ded5" fill="none"/><path d="M10 100L90 89L170 95L250 62L330 74L410 41L490 46L590 20" stroke="#315e4b" stroke-width="3" fill="none"/><path d="M10 44L90 52L170 48L250 68L330 61L410 79L490 73L590 91" stroke="#a87956" stroke-width="2" stroke-dasharray="5 5" fill="none"/></svg>
+<div class="bi-legend">
+緑：成果指数　／　茶：流入指数　（すべて架空）
+</div>
+<div class="bi-drill">
+<span>全体の変化</span><b>→</b><span>日別で時点を探す</span><b>→</b><span>記事・流入で要因を探る</span>
+</div>
+</div>
+</div>
+<p class="visual-note">Looker Studioの情報構造を示す模式画面。数値は基準100の架空例です。</p>
+</figure>
+<p><b>課題：</b>複数データソースの集計・照合と、必要な切り口での比較に負担があった。</p><p><b>判断：</b>まず集計フローを整理し、スプレッドシートの試作で指標と画面をすり合わせた。</p>
+<div class="bi-before-after">
+<div>
+<small>以前</small><h4>数字をそろえる作業に時間がかかる</h4><p>複数ASP・直接取引のデータ → スプレッドシートへ集約 → 照合・定期更新。期間途中の状況や記事別の比較をすぐ確認しづらかった。</p>
+</div>
+<div>
+<small>改善後</small><h4>必要なときに、変化の要因へ進める</h4><p>全体KPI → 日別 → 記事別・流入指標。集計結果を待つだけでなく、責任者が必要な切り口で状況を確認できる環境へ。</p>
+</div>
+</div>
+<h4>画面の前に、判断を整理する。</h4><p>「全体はどうか」「いつ変わったか」「どの記事・流入が関係するか」。確認したいことを切り口に分け、指標・期間・表示の粒度を試作で具体化。エンジニアと指標の意味や仕様をすり合わせた。</p>
+<details>
+<summary>役割・導入・学びを読む</summary><p>担当したのは、要求整理・要件定義・画面試作・仕様調整・利用者としての確認。BigQuery・SQL・Looker Studioなどの技術実装は社内エンジニアが担当した。</p><p>開発したBIは業務で使われた。「何を表示するか」を「どの判断に使うか」から定義し、利用者の課題をエンジニアと共有できる仕様へ落とし込む経験となった。</p>
+</details>
+</article>
+<article id="case03">
+<span class="num">事例 03　新市場の検証</span><h3>調査とKPI分析から、<br>別領域への転換を提案した。</h3>
+<figure class="market-visual">
+<figcaption>
+検証で変わった、事業の見立て <span>実務に基づく概念図</span>
+</figcaption>
+<div class="market-layout">
+<div class="research">
+<span class="micro">出発点</span><h4>市場調査と<br>利用者ヒアリング</h4><p>需要・競争条件・<br>選ぶときの判断材料を調べる</p>
+</div>
+<div class="gap">
+<div>
+<span>一部の獲得KPI</span><b>目標達成</b><i class="met"></i>
+</div>
+<div>
+<span>流入・事業全体のKGI</span><b>目標未達</b><i class="unmet"></i>
+</div>
+<p>施策の成功だけで、<br>事業は成立するか？</p>
+</div>
+<div class="pivot">
+<span class="micro">見直した前提</span><h4>市場規模の<br>初期仮説を再検討</h4><p>撤退・他領域への移行を提案</p><small>本人が上長へ提案 → 組織が最終判断</small>
+</div>
+</div>
+<p class="visual-note">調査から提案までの流れを示す概念図です。</p>
+</figure>
+<p><b>課題：</b>一部の獲得指標が目標に届く一方、事業全体の成果は伸び悩んでいた。</p><p><b>判断：</b>調査とKPIの分解から、市場規模の前提を再検討。別領域への転換を提案した。</p>
+<div class="decision-pivot">
+<span>判断の転換点</span><h4>施策を改善し続ける前に、<br>事業が成立する規模かを問い直す。</h4><p>一部の獲得指標が達成されても、流入と事業全体の成果は届かない。KPIを分解し、個々の施策と市場の大きさを切り分けて考えた。</p>
+</div>
+<h4>続ける以外の選択肢も、根拠とともに提案する。</h4><p>市場調査と利用者ヒアリングで参入の仮説をつくり、実行後の数値で検証。初期前提を見直した結果、上長へ撤退・他領域への移行を提案した。最終的な事業判断は組織が行った。</p>
+<details>
+<summary>役割・意思決定・学びを読む</summary><p>調査設計・ユーザーインタビュー・市場比較・KPI分析・推進と転換提案を担当。最終判断は組織が行った。</p><p>提案を経て、組織として領域転換を決定した。個々の施策の達成と事業全体の成立条件を切り分け、調査と数値から初期仮説を見直す重要性を学んだ。</p>
+</details>
+</article>
+</div>
+</section>
+<footer id="about" class="wrap">
+<div class="footer-about">
+<h2>このサイトについて</h2><p>AI記事制作、社内BI、新市場の検証。実務で何を考え、どのような判断をしたかをまとめています。</p>
+</div>
+<div class="footer-bottom">
+<span>尾島 史隆</span><span>Portfolio</span><a href="#top">ページの先頭へ ↑</a>
+</div>
+</footer>
+</main>
+</body>
+</html>
