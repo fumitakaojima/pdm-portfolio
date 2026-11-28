@@ -71,3 +71,19 @@ dd{margin:0;font-size:14px}
 .footer div{display:flex;gap:20px;flex-wrap:wrap}
 @media(max-width:680px){.header{align-items:flex-start;flex-wrap:wrap;gap:10px;padding-block:18px}nav{font-size:13px;gap:18px}.hero{padding-block:54px 46px}.desktop{display:none}.capabilities{grid-template-columns:1fr;gap:20px;margin-top:30px}.case{padding-block:34px 42px}.details,.boundary{grid-template-columns:1fr;gap:4px}.boundary>div+div{border-top:1px solid var(--line);padding-top:16px}.flow{grid-template-columns:1fr;gap:6px}.flow>.arrow{transform:rotate(90deg);line-height:1.2}.diagram{padding:14px}.diagram strong,.pair strong{font-size:15px}.pair>div{padding:12px}.decision-row{gap:8px}.decision-row span{font-size:12px!important}.skill-list>div{grid-template-columns:1fr;gap:6px}.skills{padding-block:42px}.section-title>span{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Relative results: each card is a separate project. */
+.additional-results{padding-block:48px;border-bottom:1px solid var(--line)}
+.additional-results .section-title h3{font-size:clamp(21px,3vw,28px);margin:0}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block:24px}
+.result-card{border:1px solid var(--line);padding:clamp(16px,3vw,28px);min-width:0}
+.result-number{font-size:clamp(36px,6vw,58px);font-weight:700;letter-spacing:-.04em;line-height:1.2;margin:16px 0 8px;font-variant-numeric:tabular-nums}
+.result-card h4{font-size:17px;margin-bottom:12px}
+.result-card>p:not(.kicker):not(.result-number){font-size:14px}
+.ratio-figure{margin:24px 0 0}
+.ratio-figure>div{display:grid;grid-template-columns:48px minmax(0,1fr) 54px;gap:10px;align-items:center;margin-block:10px;font-size:12px}
+.ratio-figure b{text-align:right;font-variant-numeric:tabular-nums}
+.ratio-track{background:#e6e6e6;display:block;height:12px}
+.ratio-track>span{display:block;height:100%;background:#444}
+.ratio-figure>div:first-child .ratio-track>span{background:#888}
+@media(max-width:680px){.result-cards{grid-template-columns:1fr;gap:16px}.additional-results{padding-block:34px}}
